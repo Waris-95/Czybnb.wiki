@@ -2,9 +2,9 @@
 
 [Features List](https://github.com/Waris-95/czybnb/wiki/Features-List)
 
-List of features needed for the minimum viable product, MVP
+List of features needed for the minimum viable product
 
-[Database Schema](https://github.com/ZaviarBrown/spaceXchange/wiki/Database-Schema)
+[Database Schema](https://github.com/Waris-95/czybnb/wiki/Database-Schema)
 
 Schema of the PostgresQL database
 
@@ -12,7 +12,7 @@ Schema of the PostgresQL database
 
 List of user stories for each feature and their respective acceptance criteria
 
-[Api Routes](https://github.com/ZaviarBrown/spaceXchange/wiki/API-Routes)
+[Api Routes](https://github.com/Waris-95/czybnb/wiki/API-Routes)
 
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
@@ -20,4 +20,4 @@ API routes that return JSON and that will be used by the frontend routes for acc
 
 Routes that return an HTML page that the user can interact with
 
-Check out the original site at [Robinhood](https://robinhood.com/)!!!
+Check out the site at airbnb](https://www.airbnb.com/)!!!
