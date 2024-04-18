@@ -16,8 +16,4 @@ List of user stories for each feature and their respective acceptance criteria
 
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
-[Frontend Routes](https://github.com/ZaviarBrown/spaceXchange/wiki/Frontend-Routes)
-
-Routes that return an HTML page that the user can interact with
-
 Check out the site at airbnb](https://www.airbnb.com/)
