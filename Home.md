@@ -1,1 +1,1 @@
-### ### ### **### Welcome to the czybnb wiki!**
+_**Welcome to the czybnb wiki!**_
