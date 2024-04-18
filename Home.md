@@ -1,9 +1,6 @@
-### **Welcome to czybnb**
+### **Welcome to czybnb!!**
 
-
-Welcome to the spaceXchange wiki!
-
-[MVP List](https://github.com/ZaviarBrown/spaceXchange/wiki/MVP-List)
+[Features List](https://github.com/Waris-95/czybnb/wiki/Features-List)
 
 List of features needed for the minimum viable product, MVP
 
