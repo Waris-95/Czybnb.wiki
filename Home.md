@@ -1,19 +1,17 @@
-### **Welcome to czybnb!!**
+# **🌟 Welcome to CzyBnB! 🌟**
 
-[Features List](https://github.com/Waris-95/czybnb/wiki/Features-List)
+### [🚀 Features List](https://github.com/Waris-95/czybnb/wiki/Features-List)
+Discover the comprehensive list of features required for our stellar minimum viable product.
 
-List of features needed for the minimum viable product
+### [💡 Database Schema](https://github.com/Waris-95/czybnb/wiki/Database-Schema)
+Unveil the intricate schema of our powerful PostgreSQL database, the backbone of CzyBnB's operations.
 
-[Database Schema](https://github.com/Waris-95/czybnb/wiki/Database-Schema)
+### [📚 User Stories](https://github.com/ZaviarBrown/spaceXchange/wiki/User-Stories)
+Immerse yourself in captivating user stories, meticulously detailing each feature's journey, accompanied by their exacting acceptance criteria.
 
-Schema of the PostgresQL database
+### [🔗 API Routes](https://github.com/Waris-95/czybnb/wiki/API-Routes)
+Embark on a journey through our meticulously designed API routes, serving JSON data and facilitating seamless interaction between the frontend and backend.
 
-[User Stories](https://github.com/ZaviarBrown/spaceXchange/wiki/User-Stories)
+---
 
-List of user stories for each feature and their respective acceptance criteria
-
-[Api Routes](https://github.com/Waris-95/czybnb/wiki/API-Routes)
-
-API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
-
-Check out the site at airbnb](https://www.airbnb.com/)
+🌟 **Check out the inspiration behind CzyBnB at [Airbnb](https://www.airbnb.com/).**
