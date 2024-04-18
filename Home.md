@@ -20,4 +20,4 @@ API routes that return JSON and that will be used by the frontend routes for acc
 
 Routes that return an HTML page that the user can interact with
 
-Check out the site at airbnb](https://www.airbnb.com/)!!!
+Check out the site at airbnb](https://www.airbnb.com/)
