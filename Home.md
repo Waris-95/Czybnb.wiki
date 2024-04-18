@@ -1,10 +1,10 @@
 Welcome to the CzyBnB wiki! Could you share any aspects of your codebase that demonstrate strong logic or syntax? Similarly, are there any areas of your code that you feel could benefit from refinement? Your insights would be greatly appreciated.
 
-```const formattedReviews = allReviews.map((review) => {
+const formattedReviews = allReviews.map((review) => {
   const formattedReview = review.toJSON();
   const spotImages = formattedReview.Spot.SpotImages;
   formattedReview.Spot.previewImage = spotImages.length > 0 ? spotImages[0].url : null;
-  delete formattedReview.Spot.SpotImages;```
+  delete formattedReview.Spot.SpotImages;
 
 I take pride in leveraging a ternary operator effectively within my codebase, showcasing a deep understanding of its functionality. The ternary operator serves as an efficient means to express conditional statements across various programming languages, allowing for the selection between values or expressions based on specific conditions.
 
