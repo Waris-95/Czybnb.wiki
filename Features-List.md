@@ -1,17 +1,26 @@
-# Spots
+# Servers
 
 Logged-in users can:
 
-- Create a new spot.
-- Read/view all of their spots and the spots that other users have created.
-- Update the description of their spot.
-- Delete their spot.
+- Create new servers.
+- Read/view all of their servers and the channels that other users have created.
+- Update the description of their servers & channels
+- Delete their servers & channels
 
-# Reviews
+# Messages
 
 Logged-in users can:
 
-- Create a review for a spot that is not theirs.
-- Read/view all of the reviews for a spot.
-- Update/edit their review.
-- Delete their review.
+- Send messages to other users
+- Read/view all of the messages being sent in application.
+- Update/edit their messages.
+- Delete their messages.
+
+# Reactions
+
+Logged-in users can:
+
+- Send reactions to messages
+- Read/view all of the reactions being sent in the application.
+- Update/edit their reactions.
+- Delete their reactions.
